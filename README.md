@@ -1,0 +1,1 @@
+This is a simple C console application that evaluates basic arithmetic expressions entered as a string. It parses the input manually, converts numbers using custom myAtof() function, and performs calculations without using standard library conversion functions.
